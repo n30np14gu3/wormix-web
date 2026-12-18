@@ -1,6 +1,9 @@
 # wormix-web
 
 ## Project setup
+
+Проверено на Node.js 24. Для транзитивного `@achrinza/node-ipc` закреплена версия 9.2.10 с поддержкой Node 24/25, без игнорирования `engines`. Browserslist включает Chrome 75 и новее.
+
 ```
 yarn install
 ```
